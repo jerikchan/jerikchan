@@ -20,6 +20,7 @@
 
 ## Selected Projects
 
+* **UtilityMax (效度家)** – A personal finance planning app that helps users analyze lifetime spending and financial health, understand social insurance coverage, and evaluate investment portfolios through Monte Carlo simulations. I worked on the backend using TypeScript, Hono, PostgreSQL, and AWS.
 * **[Klee](https://github.com/signerlabs/Klee)** – Multi-model AI chat desktop client built with Electron & React.js (1.7k stars on GitHub).
 * **[Brushmo](https://brushmo.com/)** - Full-stack solution using React Native, Expo, Postgres.
 * **[According Work](https://according.work/)** – A platform for automated reward distribution to open-source developers based on their contributions, with notable achievements in ETH Shenzhen and Scroll Mini General Track.
