@@ -49,6 +49,7 @@ Sure! Here's the updated list with English descriptions:
 * **Playable Creative Platform** - One-stop Playable asset management platform supporting Applovin, Unity, Facebook, GoogleAds, Moloco, and other 10+ mainstream channels
 * **Web Playable SDK/Analysis** - Seamless integration with multiple ad network SDKs (MRAID, Google, Facebook, Vungle, etc.) for easy development of playable ads
 * **Cocos Playable SDK/Framework/RPG/Component** - Playable ad development components based on Cocos Creator 3.8.x
+* **UtilityMax (效度家)** – Personal finance planning app for lifetime spending and financial health analysis, social insurance reports, and Monte Carlo portfolio simulations. I worked on backend development using TypeScript, Hono, PostgreSQL, and AWS.
 * **[Klee Desktop App](https://github.com/signerlabs/Klee)** – A multi-model AI chat desktop client built with Electron and React.js.
 * **[Artivex AI Health App](https://artivex.ai/)** – An AI-powered health and wellness platform that provides personalized wellness insights.
 * **[SeeFood AI Food App](https://seefoodai.com/en/)** – AI-driven food tracking platform designed to help users manage their diet and nutrition.
